@@ -1,12 +1,24 @@
+from core.logger import LoggerFactory
 from core.config import ConfigLoader
 
-config = ConfigLoader.load()
 
-print(config.server.id)
-print(config.server.name)
+logger = LoggerFactory.get_logger(__name__);
 
-print(config.api.url)
+def main():
+    
+    logger.info("Inciando agente de seguridad")
+    config = ConfigLoader.load()
+    
+    logger.info(f"ID: {config.server.id}")
+    logger.info(f"Name: {config.server.name}")
 
-print(config.monitor.interfaces)
+    logger.info(f"API URL: {config.api.url}")
 
-print(config.monitor.ports)
+    logger.info(f"Interfaces: {config.monitor.interfaces}")
+
+    logger.info(f"Puertos: {config.monitor.ports}")
+
+    logger.info("Configuración cargada exitosamente")
+
+if __name__ == "__main__":
+    main()
