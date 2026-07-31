@@ -1,8 +1,6 @@
-
 from core.config import ConfigLoader
-from pathlib import Path
 
-config = ConfigLoader.load(path=Path("config.yaml"))
+config = ConfigLoader.load()
 
 print(config.server.id)
 print(config.server.name)

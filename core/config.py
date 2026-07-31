@@ -1,4 +1,3 @@
-import dataclasses
 from dataclasses import dataclass
 import yaml
 from pathlib import Path
@@ -26,7 +25,7 @@ class Config:
 class ConfigLoader:
 
     @staticmethod
-    def load(path: Path) -> Config:
+    def load(path: Path = Path("config.yaml")) -> Config:
         with open(path) as file:
             data = yaml.safe_load(file)
 
