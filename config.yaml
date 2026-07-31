@@ -1,0 +1,19 @@
+server:
+  id: 1
+	name: "Servidor prueba"
+
+api:
+  url: http://localhost:8080
+
+monitor:
+
+  interfaces:
+    - eth0
+
+  ports:
+
+    - 22
+
+    - 80
+
+    - 443
